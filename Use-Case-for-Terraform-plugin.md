@@ -1,1 +1,1 @@
-1. Creating a terraform plugin that will interact with news server & publish news
+Creating a terraform plugin that will provide server details from a Data-center
